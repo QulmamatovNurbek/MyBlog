@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Men haqimda — Jasur Toshmatov. Yozuvchi, texnologiya ishqibozi va hayot o'rganuvchi.">
+  <title>Men Haqimda — MyBlog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar"></div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-dot"></span>
+        MyBlog
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html" class="active">Men haqimda</a></li>
+        <li><a href="contact.html">Bog'lanish</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-search" id="btn-search" aria-label="Qidirish">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="contact.html" class="btn-subscribe">Bog'lanish</a>
+      </div>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Bosh sahifa</a>
+  <a href="blog.html">📝 Blog</a>
+  <a href="about.html">👤 Men haqimda</a>
+  <a href="contact.html">✉️ Bog'lanish</a>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" class="search-input" id="search-input" placeholder="Maqola qidiring...">
+    </div>
+    <div class="search-results" id="search-results">
+      <p style="color: var(--text-muted); font-size: 0.875rem; padding: 8px 12px;">Qidirish uchun yozing...</p>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT HERO -->
+<section class="about-hero">
+  <div class="container">
+    <div class="about-grid">
+      <!-- IMAGE -->
+      <div class="about-img-wrap fade-in">
+        <img class="about-img"
+             src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80"
+             alt="Jasur Toshmatov">
+        <div class="about-exp-badge">
+          <div class="exp-number">5+</div>
+          <div class="exp-label">Yil tajriba</div>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="about-content fade-in">
+        <div class="about-tag">👋 Salom, men</div>
+        <h1 class="about-title">Jasur Toshmatov — Yozuvchi va Texnologiya Ishqibozi</h1>
+        <p class="about-desc">
+          2019 yildan boshlab texnologiya, ta'lim va hayot haqida yozib kelaman. Mening maqsadim — murakkab mavzularni sodda, tushunarli va qiziqarli tarzda yetkazib berish.
+        </p>
+        <p class="about-desc">
+          Sun'iy intellekt, dasturlash, shaxsiy rivojlanish va minimalizm — mening sevimli mavzularim. Har bir maqolada siz bilan haqiqiy tajribalarni va tadqiqot natijalarini ulashaman.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-item"><span class="skill-dot"></span>Sun'iy Intellekt</div>
+          <div class="skill-item"><span class="skill-dot"></span>Python / Web Dev</div>
+          <div class="skill-item"><span class="skill-dot"></span>Ta'lim psixologiyasi</div>
+          <div class="skill-item"><span class="skill-dot"></span>Minimalizm</div>
+          <div class="skill-item"><span class="skill-dot"></span>Ruhiy salomatlik</div>
+          <div class="skill-item"><span class="skill-dot"></span>Ingliz tili metodikasi</div>
+        </div>
+
+        <div class="hero-actions" style="margin-top: 32px;">
+          <a href="blog.html" class="btn-primary">
+            📖 Maqolalarni o'qish
+          </a>
+          <a href="contact.html" class="btn-ghost">
+            Bog'lanish
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section style="background: linear-gradient(135deg, rgba(99,102,241,0.04) 0%, rgba(245,158,11,0.03) 100%); padding: 60px 0;">
+  <div class="container">
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center;">
+      <div class="fade-in" style="padding: 32px; background: white; border-radius: var(--radius); border: 1px solid var(--border);">
+        <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary); margin-bottom: 8px;">50+</div>
+        <div style="font-size: 0.875rem; color: var(--text-muted);">Maqolalar yozildi</div>
+      </div>
+      <div class="fade-in" style="padding: 32px; background: white; border-radius: var(--radius); border: 1px solid var(--border);">
+        <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary); margin-bottom: 8px;">12K+</div>
+        <div style="font-size: 0.875rem; color: var(--text-muted);">Doimiy o'quvchilar</div>
+      </div>
+      <div class="fade-in" style="padding: 32px; background: white; border-radius: var(--radius); border: 1px solid var(--border);">
+        <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary); margin-bottom: 8px;">5+</div>
+        <div style="font-size: 0.875rem; color: var(--text-muted);">Yil tajriba</div>
+      </div>
+      <div class="fade-in" style="padding: 32px; background: white; border-radius: var(--radius); border: 1px solid var(--border);">
+        <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary); margin-bottom: 8px;">3</div>
+        <div style="font-size: 0.875rem; color: var(--text-muted);">Blog kategoriyalari</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MY STORY -->
+<section class="section">
+  <div class="container">
+    <div style="max-width: 780px; margin: 0 auto;">
+      <div class="section-label">Mening Hikoyam</div>
+      <h2 class="section-title" style="margin-bottom: 32px;">Nima uchun yozaman?</h2>
+
+      <p style="color: var(--text-muted); line-height: 1.9; margin-bottom: 20px; font-size: 1.05rem;">
+        2019 yili birinchi marta blogimni yozganman — oddiy bir savol bilan: "Nega ingliz tili darsliklaridan o'rganish qiyin?" O'sha savolga javob izlay-izlay, butun o'qitish psixologiyasini o'rganib chiqdim.
+      </p>
+      <p style="color: var(--text-muted); line-height: 1.9; margin-bottom: 20px; font-size: 1.05rem;">
+        Keyin sun'iy intellektga qiziqib ketdim. Python o'rganib, ML modellarini sinab, har narsani tajriba qilib, o'zlashtirganlarimni o'quvchilar bilan ulashdim. Har bir maqola — menga ham, sizga ham ta'lim.
+      </p>
+      <p style="color: var(--text-muted); line-height: 1.9; margin-bottom: 32px; font-size: 1.05rem;">
+        Bugun esa MyBlog — shunchaki blog emas, balki bilim almashish maydoni. Bu yerda siz haqiqiy, sinovdan o'tgan va tushunarli tarzda berilgan ma'lumotlar topasiz.
+      </p>
+
+      <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+        <a href="blog.html" class="btn-primary">📖 Maqolalarga o'tish</a>
+        <a href="contact.html" class="btn-ghost">✉️ Aloqaga chiqish</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">MyBlog</div>
+        <p class="footer-tagline">Bilim, ilhom va hayot tajribalari — o'zbek tilida.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">✈</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">▶</a>
+          <a href="#" class="social-btn">𝕏</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Sahifalar</div>
+        <nav class="footer-links">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">Men haqimda</a>
+          <a href="contact.html">Bog'lanish</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Kategoriyalar</div>
+        <nav class="footer-links">
+          <a href="blog.html?cat=texnologiya">💻 Texnologiya</a>
+          <a href="blog.html?cat=hayot">🌿 Hayot</a>
+          <a href="blog.html?cat=talim">📚 Ta'lim</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Aloqa</div>
+        <div class="footer-links">
+          <a href="mailto:hello@myblog.uz">hello@myblog.uz</a>
+          <a href="#">Toshkent, O'zbekiston</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 MyBlog. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

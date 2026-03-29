@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MyBlog — Texnologiya, hayot va ta'lim bo'yicha barcha maqolalar. Kategoriya va filter bilan qidiring.">
+  <meta name="keywords" content="blog, maqolalar, texnologiya, hayot, ta'lim, o'zbek">
+  <title>Blog — MyBlog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar"></div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-dot"></span>
+        MyBlog
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="about.html">Men haqimda</a></li>
+        <li><a href="contact.html">Bog'lanish</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-search" id="btn-search" aria-label="Qidirish">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="btn-subscribe" onclick="history.back()">← Orqaga</button>
+      </div>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Bosh sahifa</a>
+  <a href="blog.html">📝 Blog</a>
+  <a href="about.html">👤 Men haqimda</a>
+  <a href="contact.html">✉️ Bog'lanish</a>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" class="search-input" id="search-input" placeholder="Maqola qidiring...">
+    </div>
+    <div class="search-results" id="search-results">
+      <p style="color: var(--text-muted); font-size: 0.875rem; padding: 8px 12px;">Qidirish uchun yozing...</p>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="hero-tag" style="display:inline-flex; margin: 0 auto 12px;">📝 Blog</div>
+      <h1 class="page-title">Barcha Maqolalar</h1>
+      <p class="page-desc">Texnologiya, hayot va ta'lim haqidagi chuqur fikrlar va amaliy qo'llanmalar</p>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="section">
+  <div class="container">
+    <!-- FILTER BAR -->
+    <div class="filter-bar" id="filter-bar">
+      <!-- Rendered by JS -->
+    </div>
+
+    <!-- POSTS GRID -->
+    <div class="posts-grid" id="blog-posts">
+      <!-- Rendered by JS -->
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <button class="page-btn">→</button>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">MyBlog</div>
+        <p class="footer-tagline">Bilim, ilhom va hayot tajribalari — o'zbek tilida, siz uchun.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">✈</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">▶</a>
+          <a href="#" class="social-btn">𝕏</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Sahifalar</div>
+        <nav class="footer-links">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">Men haqimda</a>
+          <a href="contact.html">Bog'lanish</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Kategoriyalar</div>
+        <nav class="footer-links">
+          <a href="blog.html?cat=texnologiya">💻 Texnologiya</a>
+          <a href="blog.html?cat=hayot">🌿 Hayot</a>
+          <a href="blog.html?cat=talim">📚 Ta'lim</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Aloqa</div>
+        <div class="footer-links">
+          <a href="mailto:hello@myblog.uz">hello@myblog.uz</a>
+          <a href="#">Toshkent, O'zbekiston</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 MyBlog. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top">↑</button>
+
+<script src="js/main.js"></script>
+<script>
+  // Check URL param for category
+  document.addEventListener('DOMContentLoaded', () => {
+    const cat = new URLSearchParams(window.location.search).get('cat');
+    if (cat) {
+      setTimeout(() => {
+        const btn = document.querySelector(`.filter-btn[data-cat="${cat}"]`);
+        if (btn) filterPosts(cat, btn);
+      }, 100);
+    }
+  });
+</script>
+</body>
+</html>

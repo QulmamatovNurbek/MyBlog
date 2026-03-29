@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maqola — MyBlog">
+  <title>Maqola — MyBlog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress-bar"></div>
+
+<!-- HEADER -->
+<header class="header scrolled">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-dot"></span>
+        MyBlog
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="about.html">Men haqimda</a></li>
+        <li><a href="contact.html">Bog'lanish</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-search" id="btn-search" aria-label="Qidirish">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a href="blog.html" class="btn-subscribe">← Blogga qaytish</a>
+      </div>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Bosh sahifa</a>
+  <a href="blog.html">📝 Blog</a>
+  <a href="about.html">👤 Men haqimda</a>
+  <a href="contact.html">✉️ Bog'lanish</a>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" class="search-input" id="search-input" placeholder="Maqola qidiring...">
+    </div>
+    <div class="search-results" id="search-results">
+      <p style="color: var(--text-muted); font-size: 0.875rem; padding: 8px 12px;">Qidirish uchun yozing...</p>
+    </div>
+  </div>
+</div>
+
+<!-- POST HERO -->
+<div class="post-hero">
+  <div class="container">
+    <div class="post-header">
+      <div class="post-breadcrumb">
+        <a href="index.html">Bosh sahifa</a>
+        <span>/</span>
+        <a href="blog.html">Blog</a>
+        <span>/</span>
+        <span id="post-breadcrumb-title">Maqola</span>
+      </div>
+      <div class="post-category-top" id="post-category">Kategoriya</div>
+      <h1 class="post-title" id="post-title">Maqola yuklanmoqda...</h1>
+      <div class="post-meta-bar">
+        <div class="post-author-info">
+          <img class="post-author-avatar" id="post-author-img" src="https://i.pravatar.cc/44" alt="Muallif">
+          <div>
+            <div class="post-author-name" id="post-author-name">Muallif</div>
+            <div class="post-author-date" id="post-author-date">Sana</div>
+          </div>
+        </div>
+        <div class="post-meta-stats">
+          <span class="post-stat">⏱ <span id="post-read-time">5 daqiqa</span></span>
+          <span class="post-stat">👁 <span id="post-views">0 ko'rish</span></span>
+        </div>
+      </div>
+    </div>
+
+    <img class="post-cover" id="post-cover" src="" alt="Maqola rasmi" loading="eager">
+  </div>
+</div>
+
+<!-- POST CONTENT + SIDEBAR -->
+<main style="padding: 0 0 80px;">
+  <div class="container">
+    <div class="post-layout">
+      <!-- MAIN CONTENT -->
+      <article>
+        <div class="post-content" id="post-content">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- TAGS -->
+        <div class="post-tags" id="post-tags">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- SHARE -->
+        <div style="margin-top: 40px; padding: 28px; background: var(--border-light); border-radius: var(--radius); display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <span style="font-weight: 700; color: var(--text);">Ulashing:</span>
+          <a href="#" onclick="navigator.share ? navigator.share({title: document.title, url: location.href}) : null; return false;"
+             style="padding: 8px 18px; background: var(--primary); color: white; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: all 0.3s;">
+            ✈ Telegram
+          </a>
+          <a href="#" style="padding: 8px 18px; background: #1DA1F2; color: white; border-radius: 50px; font-size: 0.85rem; font-weight: 600; text-decoration: none;">
+            𝕏 Twitter
+          </a>
+          <button onclick="navigator.clipboard.writeText(location.href).then(()=>alert('Havola nusxalandi!'))"
+                  style="padding: 8px 18px; background: var(--bg-card); border: 1.5px solid var(--border); border-radius: 50px; font-size: 0.85rem; font-weight: 600; cursor: pointer; font-family: var(--font-body); color: var(--text);">
+            🔗 Havola nusxalash
+          </button>
+        </div>
+
+        <!-- AUTHOR BIO -->
+        <div style="margin-top: 40px; padding: 32px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); display: flex; gap: 20px; align-items: flex-start;">
+          <img id="bio-avatar" src="https://i.pravatar.cc/80?img=11" alt="Muallif" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <div>
+            <div style="font-weight: 800; font-size: 1rem; color: var(--text); margin-bottom: 4px;" id="bio-name">Jasur Toshmatov</div>
+            <div style="font-size: 0.8rem; color: var(--primary); font-weight: 600; margin-bottom: 10px;">Muallif · Texnologiya va Hayot</div>
+            <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.7;">Texnologiya, ta'lim va shaxsiy rivojlanish haqida yozaman. Har bir maqolada siz bilan haqiqiy tajribalarimni ulashaman. Maqolalar foydali bo'lsa, ulashing!</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-widget">
+          <div class="widget-title">Boshqa Maqolalar</div>
+          <div id="recent-posts">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+        <div class="sidebar-widget">
+          <div class="widget-title">Teglar</div>
+          <div class="tag-cloud" id="sidebar-tags">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+        <div class="sidebar-widget" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); border-color: transparent; color: white;">
+          <div style="font-size: 1.5rem; margin-bottom: 8px;">📬</div>
+          <div style="font-weight: 700; font-size: 1rem; color: white; margin-bottom: 8px;">Newsletter</div>
+          <p style="font-size: 0.85rem; color: rgba(255,255,255,0.75); margin-bottom: 16px;">Yangi maqolalarni email orqali oling</p>
+          <form onsubmit="return false;" style="display: flex; flex-direction: column; gap: 8px;">
+            <input type="email" placeholder="Email..." style="padding: 10px 14px; border-radius: 8px; border: none; font-size: 0.875rem; outline: none; font-family: inherit;">
+            <button style="padding: 10px; background: var(--secondary); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; font-family: inherit;">Obuna bo'lish</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">MyBlog</div>
+        <p class="footer-tagline">Bilim, ilhom va hayot tajribalari — o'zbek tilida, siz uchun.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">✈</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">▶</a>
+          <a href="#" class="social-btn">𝕏</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Sahifalar</div>
+        <nav class="footer-links">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">Men haqimda</a>
+          <a href="contact.html">Bog'lanish</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Kategoriyalar</div>
+        <nav class="footer-links">
+          <a href="blog.html?cat=texnologiya">💻 Texnologiya</a>
+          <a href="blog.html?cat=hayot">🌿 Hayot</a>
+          <a href="blog.html?cat=talim">📚 Ta'lim</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Aloqa</div>
+        <div class="footer-links">
+          <a href="mailto:hello@myblog.uz">hello@myblog.uz</a>
+          <a href="#">Toshkent, O'zbekiston</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 MyBlog. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

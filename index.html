@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MyBlog — Jasur Toshmatov shaxsiy blogi. Texnologiya, hayot va ta'lim haqida qiziqarli maqolalar.">
+  <meta name="keywords" content="blog, o'zbek blog, texnologiya, ta'lim, hayot, AI">
+  <meta name="author" content="Jasur Toshmatov">
+  <meta property="og:title" content="MyBlog — Zamonaviy O'zbek Blogi">
+  <meta property="og:description" content="Texnologiya, hayot va ta'lim haqidagi eng yaxshi maqolalar">
+  <meta property="og:type" content="website">
+  <title>MyBlog — Zamonaviy O'zbek Blogi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+
+<!-- PROGRESS BAR -->
+<div class="progress-bar" id="progress-bar"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-dot"></span>
+        MyBlog
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Bosh sahifa</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">Men haqimda</a></li>
+        <li><a href="contact.html">Bog'lanish</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-search" id="btn-search" aria-label="Qidirish" title="Qidirish">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="btn-subscribe" onclick="document.querySelector('.newsletter-section').scrollIntoView({behavior:'smooth'})">Obuna bo'l</button>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">🏠 Bosh sahifa</a>
+  <a href="blog.html">📝 Blog</a>
+  <a href="about.html">👤 Men haqimda</a>
+  <a href="contact.html">✉️ Bog'lanish</a>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" class="search-input" id="search-input" placeholder="Maqola qidiring...">
+    </div>
+    <div class="search-results" id="search-results">
+      <p style="color: var(--text-muted); font-size: 0.875rem; padding: 8px 12px;">Qidirish uchun yozing...</p>
+    </div>
+  </div>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          ✨ Zamonaviy O'zbek Blogi
+        </div>
+        <h1 class="hero-title">
+          Bilim, Ilhom va<br>
+          <span class="highlight">Hayot Tajribalari</span>
+        </h1>
+        <p class="hero-desc">
+          Texnologiya, ta'lim va hayot haqidagi chuqur maqolalar. 
+          Har hafta yangi bilimlar va ilhomlanuvchi g'oyalar — 
+          o'zbek tilida, siz uchun yozilgan.
+        </p>
+        <div class="hero-actions">
+          <a href="blog.html" class="btn-primary">
+            📖 Maqolalarni ko'rish
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="about.html" class="btn-ghost">Men haqimda</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Maqolalar</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">12K+</div>
+            <div class="stat-label">O'quvchilar</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">3</div>
+            <div class="stat-label">Kategoriyalar</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-main-img" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80" alt="Blog writing" loading="eager">
+        <div class="hero-floating-card card-1">
+          <div class="floating-icon purple">📝</div>
+          <div class="floating-text">
+            <div class="floating-title">Yangi maqola</div>
+            <div class="floating-sub">AI va kelajak haqida</div>
+          </div>
+        </div>
+        <div class="hero-floating-card card-2">
+          <div class="floating-icon amber">⭐</div>
+          <div class="floating-text">
+            <div class="floating-title">12,500+ o'quvchi</div>
+            <div class="floating-sub">har hafta o'qiydi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Featured</div>
+        <h2 class="section-title">Tanlangan Maqolalar</h2>
+      </div>
+      <a href="blog.html" class="view-all">
+        Barchasini ko'rish
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="featured-grid" id="featured-grid">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES SECTION -->
+<section class="section" style="background: linear-gradient(135deg, rgba(99,102,241,0.03) 0%, rgba(245,158,11,0.02) 100%); padding: 60px 0;">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Kategoriyalar</div>
+        <h2 class="section-title">Mavzular bo'yicha</h2>
+      </div>
+    </div>
+    <div class="categories-grid">
+      <a href="blog.html?cat=texnologiya" class="cat-card fade-in">
+        <span class="cat-icon">💻</span>
+        <div class="cat-name">Texnologiya</div>
+        <div class="cat-count">2 ta maqola</div>
+      </a>
+      <a href="blog.html?cat=hayot" class="cat-card fade-in">
+        <span class="cat-icon">🌿</span>
+        <div class="cat-name">Hayot</div>
+        <div class="cat-count">2 ta maqola</div>
+      </a>
+      <a href="blog.html?cat=talim" class="cat-card fade-in">
+        <span class="cat-icon">📚</span>
+        <div class="cat-name">Ta'lim</div>
+        <div class="cat-count">2 ta maqola</div>
+      </a>
+      <a href="blog.html" class="cat-card fade-in">
+        <span class="cat-icon">🌟</span>
+        <div class="cat-name">Barchasi</div>
+        <div class="cat-count">6 ta maqola</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LATEST POSTS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">So'nggi</div>
+        <h2 class="section-title">Yangi Maqolalar</h2>
+      </div>
+      <a href="blog.html" class="view-all">
+        Ko'proq ko'rish
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="posts-grid" id="latest-posts">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section">
+  <div class="container">
+    <div class="newsletter-section">
+      <div class="newsletter-content">
+        <h2 class="newsletter-title">Yangiliklarga Obuna Bo'l</h2>
+        <p class="newsletter-desc">Har hafta yangi maqolalar va ilhomlanuvchi g'oyalar to'g'ridan-to'g'ri emailingizga. Hech qachon muhim narsani o'tkazib yubormang.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Email manzilingiz..." required>
+          <button type="submit" class="newsletter-btn">Obuna bo'lish</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">MyBlog</div>
+        <p class="footer-tagline">Bilim, ilhom va hayot tajribalari — o'zbek tilida, siz uchun. Har hafta yangi maqolalar va qiziqarli g'oyalar.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" title="Telegram">✈</a>
+          <a href="#" class="social-btn" title="Instagram">📸</a>
+          <a href="#" class="social-btn" title="YouTube">▶</a>
+          <a href="#" class="social-btn" title="Twitter/X">𝕏</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Sahifalar</div>
+        <nav class="footer-links">
+          <a href="index.html">Bosh sahifa</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">Men haqimda</a>
+          <a href="contact.html">Bog'lanish</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Kategoriyalar</div>
+        <nav class="footer-links">
+          <a href="blog.html?cat=texnologiya">💻 Texnologiya</a>
+          <a href="blog.html?cat=hayot">🌿 Hayot</a>
+          <a href="blog.html?cat=talim">📚 Ta'lim</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Aloqa</div>
+        <div class="footer-links">
+          <a href="mailto:hello@myblog.uz">hello@myblog.uz</a>
+          <a href="tel:+998901234567">+998 90 123-45-67</a>
+          <a href="#">Toshkent, O'zbekiston</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 MyBlog. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Maxfiylik siyosati</a>
+        <a href="#">Foydalanish shartlari</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="back-to-top" title="Yuqoriga qaytish">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
